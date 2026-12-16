@@ -63,3 +63,7 @@ saving, because Excel locks the file.
 
 Edit `labels.txt`, one label per line. They are only suggestions: you can type anything in the label box, and
 labels already used in the CSV are added to the list.
+
+## Licence
+
+[MIT](LICENSE): free to use, change and share, including commercially.
