@@ -1,0 +1,8 @@
+# Labels suggested in the drop-down, one per line. You can always type any other label.
+loud_voice
+crowd
+alert
+impact
+machinery
+dog_bark
+unknown
