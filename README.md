@@ -34,6 +34,8 @@ Only tested on Windows. On Linux you may also need the system packages `python3-
 
 ## Use
 
+![The whole app window: folder and file buttons at the top, the plot in the middle, then the playback, Onset, Offset, Label and Save controls, and the list of saved rows](images/app_window.png)
+
 1. Open a folder of sounds (`.wav`, `.flac`, `.ogg`, `.mp3`, `.aif`, `.aiff`).
 2. Press **Play**, then **Onset** when the sound starts and **Offset** when it ends. You can also drag across
    the plot, or type the times in seconds.
