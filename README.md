@@ -3,6 +3,10 @@
 A small desktop app for labelling sound events. Go through a folder of recordings, mark where each sound
 starts and ends, give it any label, and save everything to one CSV file.
 
+![The app with a 10-second street recording open: waveform and spectrogram, one saved region in orange, a new selection in blue, and the Onset, Offset, Label and Save controls below](images/app.png)
+
+*Orange: a region already saved. Blue: the new selection, not saved yet. Red line: the playhead.*
+
 - Waveform and spectrogram, with a playhead that moves in real time
 - **Onset** and **Offset** buttons, or drag across the plot to select a region
 - **Play selection** to check just the marked part
@@ -45,6 +49,21 @@ Click the plot to move the playhead. Select a saved row to jump to it, or delete
 | `--csv FILE` | where to save (default: `annotations.csv` inside the folder) |
 | `--labels FILE` | labels to suggest, one per line (default: `labels.txt` next to the app) |
 
+## What an annotation looks like
+
+This street recording has three bursts of machinery noise. Each one is a region with a start, an end and a label:
+
+![Waveform and spectrogram of the recording, with three orange regions labelled machinery](images/annotation.png)
+
+They are saved as three rows in the CSV:
+
+```csv
+onset,offset,label,filename
+4.474,5.667,machinery,025_sonyc_12_027389.wav
+8.436,9.188,machinery,025_sonyc_12_027389.wav
+9.568,10.000,machinery,025_sonyc_12_027389.wav
+```
+
 ## Output
 
 Each **Save** adds one row to the CSV straight away. Times are in seconds.
@@ -67,3 +86,6 @@ labels already used in the CSV are added to the list.
 ## Licence
 
 [MIT](LICENSE): free to use, change and share, including commercially.
+
+The recording in the pictures is from [SONYC-UST v2](https://zenodo.org/records/3966543), licensed
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The labels are our own.
